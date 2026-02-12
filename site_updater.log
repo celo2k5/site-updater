@@ -1,0 +1,595 @@
+2026-02-11 21:06:11,852 - INFO - Starting website updater
+2026-02-11 21:06:11,853 - INFO - Checking website: https://example.com
+2026-02-11 21:06:12,223 - INFO - First time checking https://example.com
+2026-02-11 21:06:12,226 - INFO - Checking website: https://httpbin.org/html
+2026-02-11 21:06:12,630 - INFO - First time checking https://httpbin.org/html
+2026-02-11 21:06:12,632 - INFO - Update check completed
+2026-02-11 21:09:06,610 - INFO - Starting continuous website monitoring
+2026-02-11 21:09:06,611 - INFO - Checking every 30 seconds
+2026-02-11 21:09:06,611 - INFO - Press Ctrl+C to stop
+2026-02-11 21:09:06,622 - INFO - ==================================================
+2026-02-11 21:09:06,622 - INFO - Starting check cycle at 2026-02-11 21:09:06
+2026-02-11 21:09:06,622 - INFO - Checking website: https://example.com
+2026-02-11 21:09:07,018 - INFO - No changes detected for https://example.com
+2026-02-11 21:09:07,019 - INFO - Checking website: https://httpbin.org/html
+2026-02-11 21:09:07,431 - INFO - No changes detected for https://httpbin.org/html
+2026-02-11 21:09:07,439 - INFO - No changes detected on any website
+2026-02-11 21:09:07,440 - INFO - Next check in 30 seconds...
+2026-02-11 21:09:37,443 - INFO - ==================================================
+2026-02-11 21:09:37,443 - INFO - Starting check cycle at 2026-02-11 21:09:37
+2026-02-11 21:09:37,444 - INFO - Checking website: https://example.com
+2026-02-11 21:09:38,014 - INFO - No changes detected for https://example.com
+2026-02-11 21:09:38,014 - INFO - Checking website: https://httpbin.org/html
+2026-02-11 21:09:38,545 - INFO - No changes detected for https://httpbin.org/html
+2026-02-11 21:09:38,550 - INFO - No changes detected on any website
+2026-02-11 21:09:38,550 - INFO - Next check in 30 seconds...
+2026-02-11 21:10:08,552 - INFO - ==================================================
+2026-02-11 21:10:08,553 - INFO - Starting check cycle at 2026-02-11 21:10:08
+2026-02-11 21:10:08,553 - INFO - Checking website: https://example.com
+2026-02-11 21:10:08,944 - INFO - No changes detected for https://example.com
+2026-02-11 21:10:08,945 - INFO - Checking website: https://httpbin.org/html
+2026-02-11 21:10:09,693 - INFO - No changes detected for https://httpbin.org/html
+2026-02-11 21:10:09,701 - INFO - No changes detected on any website
+2026-02-11 21:10:09,701 - INFO - Next check in 30 seconds...
+2026-02-11 21:10:39,704 - INFO - ==================================================
+2026-02-11 21:10:39,705 - INFO - Starting check cycle at 2026-02-11 21:10:39
+2026-02-11 21:10:39,705 - INFO - Checking website: https://example.com
+2026-02-11 21:10:40,073 - INFO - No changes detected for https://example.com
+2026-02-11 21:10:40,074 - INFO - Checking website: https://httpbin.org/html
+2026-02-11 21:10:40,692 - INFO - No changes detected for https://httpbin.org/html
+2026-02-11 21:10:40,697 - INFO - No changes detected on any website
+2026-02-11 21:10:40,697 - INFO - Next check in 30 seconds...
+2026-02-11 21:11:06,828 - INFO - 
+Monitoring stopped by user
+2026-02-11 21:23:20,104 - INFO - Starting continuous website monitoring
+2026-02-11 21:23:20,104 - INFO - Checking every 30 seconds
+2026-02-11 21:23:20,104 - INFO - Press Ctrl+C to stop
+2026-02-11 21:23:20,104 - INFO - ==================================================
+2026-02-11 21:23:20,105 - INFO - Starting check cycle at 2026-02-11 21:23:20
+2026-02-11 21:23:20,105 - INFO - Checking website: https://example.com
+2026-02-11 21:23:20,545 - INFO - No changes detected for https://example.com
+2026-02-11 21:23:20,545 - INFO - Checking website: https://httpbin.org/html
+2026-02-11 21:23:21,279 - INFO - No changes detected for https://httpbin.org/html
+2026-02-11 21:23:21,285 - INFO - No changes detected on any website
+2026-02-11 21:23:21,285 - INFO - Next check in 30 seconds...
+2026-02-11 21:23:49,874 - INFO - 
+Monitoring stopped by user
+2026-02-11 21:23:59,698 - INFO - Starting continuous website monitoring
+2026-02-11 21:23:59,699 - INFO - Checking every 30 seconds
+2026-02-11 21:23:59,699 - INFO - Press Ctrl+C to stop
+2026-02-11 21:23:59,699 - INFO - ==================================================
+2026-02-11 21:23:59,700 - INFO - Starting check cycle at 2026-02-11 21:23:59
+2026-02-11 21:23:59,700 - INFO - Checking website: https://example.com
+2026-02-11 21:24:00,077 - INFO - No changes detected for https://example.com
+2026-02-11 21:24:00,078 - INFO - Checking website: https://httpbin.org/html
+2026-02-11 21:24:00,459 - INFO - No changes detected for https://httpbin.org/html
+2026-02-11 21:24:00,465 - INFO - No changes detected on any website
+2026-02-11 21:24:00,465 - INFO - Next check in 30 seconds...
+2026-02-11 21:24:13,198 - INFO - 
+Monitoring stopped by user
+2026-02-11 21:25:02,718 - INFO - Starting continuous website monitoring
+2026-02-11 21:25:02,719 - INFO - Checking every 30 seconds
+2026-02-11 21:25:02,719 - INFO - Press Ctrl+C to stop
+2026-02-11 21:25:02,719 - INFO - ==================================================
+2026-02-11 21:25:02,719 - INFO - Starting check cycle at 2026-02-11 21:25:02
+2026-02-11 21:25:02,719 - INFO - Checking website: https://example.com
+2026-02-11 21:25:03,516 - INFO - No changes detected for https://example.com
+2026-02-11 21:25:03,517 - INFO - Checking website: https://httpbin.org/html
+2026-02-11 21:25:04,321 - INFO - No changes detected for https://httpbin.org/html
+2026-02-11 21:25:04,328 - INFO - No changes detected on any website
+2026-02-11 21:25:04,328 - INFO - Next check in 30 seconds...
+2026-02-11 21:25:34,330 - INFO - ==================================================
+2026-02-11 21:25:34,331 - INFO - Starting check cycle at 2026-02-11 21:25:34
+2026-02-11 21:25:34,331 - INFO - Checking website: https://example.com
+2026-02-11 21:25:35,038 - INFO - No changes detected for https://example.com
+2026-02-11 21:25:35,039 - INFO - Checking website: https://httpbin.org/html
+2026-02-11 21:25:35,648 - INFO - No changes detected for https://httpbin.org/html
+2026-02-11 21:25:35,658 - INFO - No changes detected on any website
+2026-02-11 21:25:35,658 - INFO - Next check in 30 seconds...
+2026-02-11 21:25:40,381 - INFO - 
+Monitoring stopped by user
+2026-02-11 21:25:50,791 - INFO - Starting continuous website monitoring
+2026-02-11 21:25:50,791 - INFO - Checking every 30 seconds
+2026-02-11 21:25:50,791 - INFO - Press Ctrl+C to stop
+2026-02-11 21:25:50,792 - INFO - ==================================================
+2026-02-11 21:25:50,792 - INFO - Starting check cycle at 2026-02-11 21:25:50
+2026-02-11 21:25:50,792 - INFO - Checking website: https://example.com
+2026-02-11 21:25:51,197 - INFO - No changes detected for https://example.com
+2026-02-11 21:25:51,198 - INFO - Checking website: https://httpbin.org/html
+2026-02-11 21:25:51,858 - INFO - No changes detected for https://httpbin.org/html
+2026-02-11 21:25:51,869 - INFO - No changes detected on any website
+2026-02-11 21:25:51,869 - INFO - Next check in 30 seconds...
+2026-02-11 21:26:21,871 - INFO - ==================================================
+2026-02-11 21:26:21,872 - INFO - Starting check cycle at 2026-02-11 21:26:21
+2026-02-11 21:26:21,872 - INFO - Checking website: https://example.com
+2026-02-11 21:26:22,509 - INFO - No changes detected for https://example.com
+2026-02-11 21:26:22,510 - INFO - Checking website: https://httpbin.org/html
+2026-02-11 21:26:23,231 - INFO - No changes detected for https://httpbin.org/html
+2026-02-11 21:26:23,247 - INFO - No changes detected on any website
+2026-02-11 21:26:23,247 - INFO - Next check in 30 seconds...
+2026-02-11 21:26:29,086 - INFO - 
+Monitoring stopped by user
+2026-02-11 21:26:30,378 - INFO - Starting continuous website monitoring
+2026-02-11 21:26:30,378 - INFO - Checking every 30 seconds
+2026-02-11 21:26:30,379 - INFO - Press Ctrl+C to stop
+2026-02-11 21:26:30,379 - INFO - ==================================================
+2026-02-11 21:26:30,379 - INFO - Starting check cycle at 2026-02-11 21:26:30
+2026-02-11 21:26:30,379 - INFO - Checking website: https://example.com
+2026-02-11 21:26:31,544 - INFO - No changes detected for https://example.com
+2026-02-11 21:26:31,545 - INFO - Checking website: https://httpbin.org/html
+2026-02-11 21:26:32,641 - INFO - No changes detected for https://httpbin.org/html
+2026-02-11 21:26:32,650 - INFO - No changes detected on any website
+2026-02-11 21:26:32,651 - INFO - Next check in 30 seconds...
+2026-02-11 21:26:34,166 - INFO - 
+Monitoring stopped by user
+2026-02-11 21:26:59,965 - INFO - Starting continuous website monitoring
+2026-02-11 21:26:59,966 - INFO - Checking every 30 seconds
+2026-02-11 21:26:59,966 - INFO - Press Ctrl+C to stop
+2026-02-11 21:26:59,966 - INFO - ==================================================
+2026-02-11 21:26:59,966 - INFO - Starting check cycle at 2026-02-11 21:26:59
+2026-02-11 21:26:59,967 - INFO - Checking website: https://example.com
+2026-02-11 21:27:00,366 - INFO - No changes detected for https://example.com
+2026-02-11 21:27:00,367 - INFO - Checking website: https://httpbin.org/html
+2026-02-11 21:27:00,767 - INFO - No changes detected for https://httpbin.org/html
+2026-02-11 21:27:00,767 - INFO - [No changes] https://example.com
+2026-02-11 21:27:00,768 - INFO - [No changes] https://httpbin.org/html
+2026-02-11 21:27:00,768 - INFO - No changes detected on any website
+2026-02-11 21:27:00,768 - INFO - Next check in 30 seconds...
+2026-02-11 21:27:16,843 - INFO - 
+Monitoring stopped by user
+2026-02-11 21:27:17,774 - INFO - Starting continuous website monitoring
+2026-02-11 21:27:17,775 - INFO - Checking every 30 seconds
+2026-02-11 21:27:17,775 - INFO - Press Ctrl+C to stop
+2026-02-11 21:27:17,775 - INFO - ==================================================
+2026-02-11 21:27:17,775 - INFO - Starting check cycle at 2026-02-11 21:27:17
+2026-02-11 21:27:17,775 - INFO - Checking website: https://example.com
+2026-02-11 21:27:18,166 - INFO - No changes detected for https://example.com
+2026-02-11 21:27:18,167 - INFO - Checking website: https://httpbin.org/html
+2026-02-11 21:27:19,145 - INFO - No changes detected for https://httpbin.org/html
+2026-02-11 21:27:19,146 - INFO - [No changes] https://example.com
+2026-02-11 21:27:19,146 - INFO - [No changes] https://httpbin.org/html
+2026-02-11 21:27:19,146 - INFO - No changes detected on any website
+2026-02-11 21:27:19,147 - INFO - Next check in 30 seconds...
+2026-02-11 21:27:29,813 - INFO - 
+Monitoring stopped by user
+2026-02-11 21:27:44,622 - INFO - Starting continuous website monitoring
+2026-02-11 21:27:44,622 - INFO - Checking every 5 seconds
+2026-02-11 21:27:44,622 - INFO - Press Ctrl+C to stop
+2026-02-11 21:27:44,623 - INFO - ==================================================
+2026-02-11 21:27:44,623 - INFO - Starting check cycle at 2026-02-11 21:27:44
+2026-02-11 21:27:44,623 - INFO - Checking website: https://example.com
+2026-02-11 21:27:45,033 - INFO - No changes detected for https://example.com
+2026-02-11 21:27:45,033 - INFO - Checking website: https://httpbin.org/html
+2026-02-11 21:27:45,443 - INFO - No changes detected for https://httpbin.org/html
+2026-02-11 21:27:45,444 - INFO - [No changes] https://example.com
+2026-02-11 21:27:45,444 - INFO - [No changes] https://httpbin.org/html
+2026-02-11 21:27:45,445 - INFO - No changes detected on any website
+2026-02-11 21:27:45,445 - INFO - Next check in 5 seconds...
+2026-02-11 21:27:50,446 - INFO - ==================================================
+2026-02-11 21:27:50,447 - INFO - Starting check cycle at 2026-02-11 21:27:50
+2026-02-11 21:27:50,447 - INFO - Checking website: https://example.com
+2026-02-11 21:27:51,175 - INFO - No changes detected for https://example.com
+2026-02-11 21:27:51,175 - INFO - Checking website: https://httpbin.org/html
+2026-02-11 21:27:51,623 - INFO - No changes detected for https://httpbin.org/html
+2026-02-11 21:27:51,623 - INFO - [No changes] https://example.com
+2026-02-11 21:27:51,623 - INFO - [No changes] https://httpbin.org/html
+2026-02-11 21:27:51,623 - INFO - No changes detected on any website
+2026-02-11 21:27:51,624 - INFO - Next check in 5 seconds...
+2026-02-11 21:27:56,625 - INFO - ==================================================
+2026-02-11 21:27:56,625 - INFO - Starting check cycle at 2026-02-11 21:27:56
+2026-02-11 21:27:56,626 - INFO - Checking website: https://example.com
+2026-02-11 21:27:57,035 - INFO - No changes detected for https://example.com
+2026-02-11 21:27:57,035 - INFO - Checking website: https://httpbin.org/html
+2026-02-11 21:27:57,457 - INFO - No changes detected for https://httpbin.org/html
+2026-02-11 21:27:57,457 - INFO - [No changes] https://example.com
+2026-02-11 21:27:57,458 - INFO - [No changes] https://httpbin.org/html
+2026-02-11 21:27:57,458 - INFO - No changes detected on any website
+2026-02-11 21:27:57,458 - INFO - Next check in 5 seconds...
+2026-02-11 21:28:02,459 - INFO - ==================================================
+2026-02-11 21:28:02,459 - INFO - Starting check cycle at 2026-02-11 21:28:02
+2026-02-11 21:28:02,460 - INFO - Checking website: https://example.com
+2026-02-11 21:28:02,852 - INFO - No changes detected for https://example.com
+2026-02-11 21:28:02,853 - INFO - Checking website: https://httpbin.org/html
+2026-02-11 21:28:03,267 - INFO - No changes detected for https://httpbin.org/html
+2026-02-11 21:28:03,267 - INFO - [No changes] https://example.com
+2026-02-11 21:28:03,268 - INFO - [No changes] https://httpbin.org/html
+2026-02-11 21:28:03,268 - INFO - No changes detected on any website
+2026-02-11 21:28:03,269 - INFO - Next check in 5 seconds...
+2026-02-11 21:28:08,270 - INFO - ==================================================
+2026-02-11 21:28:08,270 - INFO - Starting check cycle at 2026-02-11 21:28:08
+2026-02-11 21:28:08,271 - INFO - Checking website: https://example.com
+2026-02-11 21:28:08,651 - INFO - No changes detected for https://example.com
+2026-02-11 21:28:08,652 - INFO - Checking website: https://httpbin.org/html
+2026-02-11 21:28:09,054 - INFO - No changes detected for https://httpbin.org/html
+2026-02-11 21:28:09,054 - INFO - [No changes] https://example.com
+2026-02-11 21:28:09,055 - INFO - [No changes] https://httpbin.org/html
+2026-02-11 21:28:09,055 - INFO - No changes detected on any website
+2026-02-11 21:28:09,056 - INFO - Next check in 5 seconds...
+2026-02-11 21:28:10,914 - INFO - 
+Monitoring stopped by user
+2026-02-11 21:33:39,801 - INFO - Starting continuous website monitoring
+2026-02-11 21:33:39,802 - INFO - Checking every 5 seconds
+2026-02-11 21:33:39,802 - INFO - Press Ctrl+C to stop
+2026-02-11 21:33:39,802 - INFO - ==================================================
+2026-02-11 21:33:39,802 - INFO - Starting check cycle at 2026-02-11 21:33:39
+2026-02-11 21:33:39,802 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:33:40,914 - INFO - First time checking https://incelship.com/
+2026-02-11 21:33:40,927 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:33:40,927 - INFO - No changes detected on any website
+2026-02-11 21:33:40,927 - INFO - Next check in 5 seconds...
+2026-02-11 21:33:45,928 - INFO - ==================================================
+2026-02-11 21:33:45,929 - INFO - Starting check cycle at 2026-02-11 21:33:45
+2026-02-11 21:33:45,929 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:33:46,359 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:33:46,359 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:33:46,360 - INFO - No changes detected on any website
+2026-02-11 21:33:46,360 - INFO - Next check in 5 seconds...
+2026-02-11 21:33:51,361 - INFO - ==================================================
+2026-02-11 21:33:51,361 - INFO - Starting check cycle at 2026-02-11 21:33:51
+2026-02-11 21:33:51,362 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:33:51,888 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:33:51,888 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:33:51,889 - INFO - No changes detected on any website
+2026-02-11 21:33:51,890 - INFO - Next check in 5 seconds...
+2026-02-11 21:33:56,891 - INFO - ==================================================
+2026-02-11 21:33:56,891 - INFO - Starting check cycle at 2026-02-11 21:33:56
+2026-02-11 21:33:56,892 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:33:57,294 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:33:57,294 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:33:57,295 - INFO - No changes detected on any website
+2026-02-11 21:33:57,295 - INFO - Next check in 5 seconds...
+2026-02-11 21:34:02,296 - INFO - ==================================================
+2026-02-11 21:34:02,297 - INFO - Starting check cycle at 2026-02-11 21:34:02
+2026-02-11 21:34:02,297 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:34:02,734 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:34:02,735 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:34:02,736 - INFO - No changes detected on any website
+2026-02-11 21:34:02,736 - INFO - Next check in 5 seconds...
+2026-02-11 21:34:05,469 - INFO - 
+Monitoring stopped by user
+2026-02-11 21:34:24,719 - INFO - Starting continuous website monitoring
+2026-02-11 21:34:24,719 - INFO - Checking every 5 seconds
+2026-02-11 21:34:24,719 - INFO - Press Ctrl+C to stop
+2026-02-11 21:34:24,720 - INFO - ==================================================
+2026-02-11 21:34:24,720 - INFO - Starting check cycle at 2026-02-11 21:34:24
+2026-02-11 21:34:24,720 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:34:25,250 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:34:25,250 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:34:25,251 - INFO - No changes detected on any website
+2026-02-11 21:34:25,251 - INFO - Next check in 5 seconds...
+2026-02-11 21:34:30,252 - INFO - ==================================================
+2026-02-11 21:34:30,253 - INFO - Starting check cycle at 2026-02-11 21:34:30
+2026-02-11 21:34:30,253 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:34:30,677 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:34:30,677 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:34:30,677 - INFO - No changes detected on any website
+2026-02-11 21:34:30,678 - INFO - Next check in 5 seconds...
+2026-02-11 21:34:35,678 - INFO - ==================================================
+2026-02-11 21:34:35,679 - INFO - Starting check cycle at 2026-02-11 21:34:35
+2026-02-11 21:34:35,680 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:34:36,088 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:34:36,088 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:34:36,089 - INFO - No changes detected on any website
+2026-02-11 21:34:36,090 - INFO - Next check in 5 seconds...
+2026-02-11 21:34:41,091 - INFO - ==================================================
+2026-02-11 21:34:41,091 - INFO - Starting check cycle at 2026-02-11 21:34:41
+2026-02-11 21:34:41,091 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:34:41,615 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:34:41,616 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:34:41,616 - INFO - No changes detected on any website
+2026-02-11 21:34:41,617 - INFO - Next check in 5 seconds...
+2026-02-11 21:34:46,618 - INFO - ==================================================
+2026-02-11 21:34:46,618 - INFO - Starting check cycle at 2026-02-11 21:34:46
+2026-02-11 21:34:46,618 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:34:47,006 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:34:47,006 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:34:47,006 - INFO - No changes detected on any website
+2026-02-11 21:34:47,007 - INFO - Next check in 5 seconds...
+2026-02-11 21:34:52,007 - INFO - ==================================================
+2026-02-11 21:34:52,008 - INFO - Starting check cycle at 2026-02-11 21:34:52
+2026-02-11 21:34:52,008 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:34:52,529 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:34:52,529 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:34:52,530 - INFO - No changes detected on any website
+2026-02-11 21:34:52,530 - INFO - Next check in 5 seconds...
+2026-02-11 21:34:57,531 - INFO - ==================================================
+2026-02-11 21:34:57,531 - INFO - Starting check cycle at 2026-02-11 21:34:57
+2026-02-11 21:34:57,531 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:34:58,061 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:34:58,062 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:34:58,062 - INFO - No changes detected on any website
+2026-02-11 21:34:58,062 - INFO - Next check in 5 seconds...
+2026-02-11 21:35:03,064 - INFO - ==================================================
+2026-02-11 21:35:03,064 - INFO - Starting check cycle at 2026-02-11 21:35:03
+2026-02-11 21:35:03,065 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:35:03,538 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:35:03,539 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:35:03,539 - INFO - No changes detected on any website
+2026-02-11 21:35:03,539 - INFO - Next check in 5 seconds...
+2026-02-11 21:35:08,540 - INFO - ==================================================
+2026-02-11 21:35:08,541 - INFO - Starting check cycle at 2026-02-11 21:35:08
+2026-02-11 21:35:08,541 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:35:08,978 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:35:08,978 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:35:08,979 - INFO - No changes detected on any website
+2026-02-11 21:35:08,979 - INFO - Next check in 5 seconds...
+2026-02-11 21:35:13,980 - INFO - ==================================================
+2026-02-11 21:35:13,980 - INFO - Starting check cycle at 2026-02-11 21:35:13
+2026-02-11 21:35:13,981 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:35:14,705 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:35:14,706 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:35:14,706 - INFO - No changes detected on any website
+2026-02-11 21:35:14,707 - INFO - Next check in 5 seconds...
+2026-02-11 21:35:19,708 - INFO - ==================================================
+2026-02-11 21:35:19,708 - INFO - Starting check cycle at 2026-02-11 21:35:19
+2026-02-11 21:35:19,708 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:35:20,808 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:35:20,809 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:35:20,809 - INFO - No changes detected on any website
+2026-02-11 21:35:20,809 - INFO - Next check in 5 seconds...
+2026-02-11 21:35:25,810 - INFO - ==================================================
+2026-02-11 21:35:25,812 - INFO - Starting check cycle at 2026-02-11 21:35:25
+2026-02-11 21:35:25,812 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:35:26,573 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:35:26,575 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:35:26,575 - INFO - No changes detected on any website
+2026-02-11 21:35:26,576 - INFO - Next check in 5 seconds...
+2026-02-11 21:35:31,577 - INFO - ==================================================
+2026-02-11 21:35:31,577 - INFO - Starting check cycle at 2026-02-11 21:35:31
+2026-02-11 21:35:31,577 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:35:32,139 - INFO - Changes detected for https://incelship.com/
+2026-02-11 21:35:32,144 - INFO - Diff report saved: reports/changes_28d58fd769cecdfddb9cfb5c1f3100f0_20260211_213532.html
+2026-02-11 21:35:32,146 - INFO - [CHANGES DETECTED] https://incelship.com/
+2026-02-11 21:35:32,147 - INFO -    Report saved: reports/changes_28d58fd769cecdfddb9cfb5c1f3100f0_20260211_213532.html
+2026-02-11 21:35:32,147 - INFO - Next check in 5 seconds...
+2026-02-11 21:35:37,148 - INFO - ==================================================
+2026-02-11 21:35:37,149 - INFO - Starting check cycle at 2026-02-11 21:35:37
+2026-02-11 21:35:37,149 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:35:37,641 - INFO - Changes detected for https://incelship.com/
+2026-02-11 21:35:37,643 - INFO - Diff report saved: reports/changes_28d58fd769cecdfddb9cfb5c1f3100f0_20260211_213537.html
+2026-02-11 21:35:37,645 - INFO - [CHANGES DETECTED] https://incelship.com/
+2026-02-11 21:35:37,645 - INFO -    Report saved: reports/changes_28d58fd769cecdfddb9cfb5c1f3100f0_20260211_213537.html
+2026-02-11 21:35:37,645 - INFO - Next check in 5 seconds...
+2026-02-11 21:35:42,646 - INFO - ==================================================
+2026-02-11 21:35:42,646 - INFO - Starting check cycle at 2026-02-11 21:35:42
+2026-02-11 21:35:42,647 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:35:43,173 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:35:43,173 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:35:43,174 - INFO - No changes detected on any website
+2026-02-11 21:35:43,174 - INFO - Next check in 5 seconds...
+2026-02-11 21:35:48,175 - INFO - ==================================================
+2026-02-11 21:35:48,176 - INFO - Starting check cycle at 2026-02-11 21:35:48
+2026-02-11 21:35:48,176 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:35:48,893 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:35:48,894 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:35:48,894 - INFO - No changes detected on any website
+2026-02-11 21:35:48,895 - INFO - Next check in 5 seconds...
+2026-02-11 21:35:53,896 - INFO - ==================================================
+2026-02-11 21:35:53,896 - INFO - Starting check cycle at 2026-02-11 21:35:53
+2026-02-11 21:35:53,896 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:35:54,429 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:35:54,429 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:35:54,430 - INFO - No changes detected on any website
+2026-02-11 21:35:54,431 - INFO - Next check in 5 seconds...
+2026-02-11 21:35:59,432 - INFO - ==================================================
+2026-02-11 21:35:59,432 - INFO - Starting check cycle at 2026-02-11 21:35:59
+2026-02-11 21:35:59,432 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:35:59,862 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:35:59,863 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:35:59,863 - INFO - No changes detected on any website
+2026-02-11 21:35:59,863 - INFO - Next check in 5 seconds...
+2026-02-11 21:36:04,864 - INFO - ==================================================
+2026-02-11 21:36:04,864 - INFO - Starting check cycle at 2026-02-11 21:36:04
+2026-02-11 21:36:04,865 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:36:05,549 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:36:05,550 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:36:05,550 - INFO - No changes detected on any website
+2026-02-11 21:36:05,551 - INFO - Next check in 5 seconds...
+2026-02-11 21:36:10,552 - INFO - ==================================================
+2026-02-11 21:36:10,553 - INFO - Starting check cycle at 2026-02-11 21:36:10
+2026-02-11 21:36:10,554 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:36:11,342 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:36:11,343 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:36:11,343 - INFO - No changes detected on any website
+2026-02-11 21:36:11,344 - INFO - Next check in 5 seconds...
+2026-02-11 21:36:16,346 - INFO - ==================================================
+2026-02-11 21:36:16,347 - INFO - Starting check cycle at 2026-02-11 21:36:16
+2026-02-11 21:36:16,347 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:36:17,084 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:36:17,085 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:36:17,086 - INFO - No changes detected on any website
+2026-02-11 21:36:17,086 - INFO - Next check in 5 seconds...
+2026-02-11 21:36:22,088 - INFO - ==================================================
+2026-02-11 21:36:22,088 - INFO - Starting check cycle at 2026-02-11 21:36:22
+2026-02-11 21:36:22,089 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:36:22,774 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:36:22,774 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:36:22,774 - INFO - No changes detected on any website
+2026-02-11 21:36:22,775 - INFO - Next check in 5 seconds...
+2026-02-11 21:36:27,776 - INFO - ==================================================
+2026-02-11 21:36:27,777 - INFO - Starting check cycle at 2026-02-11 21:36:27
+2026-02-11 21:36:27,777 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:36:28,330 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:36:28,330 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:36:28,330 - INFO - No changes detected on any website
+2026-02-11 21:36:28,331 - INFO - Next check in 5 seconds...
+2026-02-11 21:36:33,332 - INFO - ==================================================
+2026-02-11 21:36:33,332 - INFO - Starting check cycle at 2026-02-11 21:36:33
+2026-02-11 21:36:33,332 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:36:33,962 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:36:33,962 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:36:33,962 - INFO - No changes detected on any website
+2026-02-11 21:36:33,963 - INFO - Next check in 5 seconds...
+2026-02-11 21:36:35,540 - INFO - 
+Monitoring stopped by user
+2026-02-11 21:45:44,903 - INFO - Starting continuous website monitoring
+2026-02-11 21:45:44,904 - INFO - Checking every 5 seconds
+2026-02-11 21:45:44,907 - INFO - Press Ctrl+C to stop
+2026-02-11 21:45:44,908 - INFO - ==================================================
+2026-02-11 21:45:44,908 - INFO - Starting check cycle at 2026-02-11 21:45:44
+2026-02-11 21:45:44,909 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:45:45,940 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:45:45,941 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:45:45,942 - INFO - No changes detected on any website
+2026-02-11 21:45:45,942 - INFO - Next check in 5 seconds...
+2026-02-11 21:45:50,944 - INFO - ==================================================
+2026-02-11 21:45:50,945 - INFO - Starting check cycle at 2026-02-11 21:45:50
+2026-02-11 21:45:50,946 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:45:51,846 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:45:51,846 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:45:51,847 - INFO - No changes detected on any website
+2026-02-11 21:45:51,848 - INFO - Next check in 5 seconds...
+2026-02-11 21:45:56,850 - INFO - ==================================================
+2026-02-11 21:45:56,850 - INFO - Starting check cycle at 2026-02-11 21:45:56
+2026-02-11 21:45:56,851 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:45:57,276 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:45:57,277 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:45:57,277 - INFO - No changes detected on any website
+2026-02-11 21:45:57,278 - INFO - Next check in 5 seconds...
+2026-02-11 21:46:02,279 - INFO - ==================================================
+2026-02-11 21:46:02,279 - INFO - Starting check cycle at 2026-02-11 21:46:02
+2026-02-11 21:46:02,279 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:46:02,732 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:46:02,732 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:46:02,732 - INFO - No changes detected on any website
+2026-02-11 21:46:02,733 - INFO - Next check in 5 seconds...
+2026-02-11 21:46:07,733 - INFO - ==================================================
+2026-02-11 21:46:07,735 - INFO - Starting check cycle at 2026-02-11 21:46:07
+2026-02-11 21:46:07,736 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:46:08,485 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:46:08,487 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:46:08,488 - INFO - No changes detected on any website
+2026-02-11 21:46:08,489 - INFO - Next check in 5 seconds...
+2026-02-11 21:46:13,490 - INFO - ==================================================
+2026-02-11 21:46:13,491 - INFO - Starting check cycle at 2026-02-11 21:46:13
+2026-02-11 21:46:13,492 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:46:14,218 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:46:14,219 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:46:14,219 - INFO - No changes detected on any website
+2026-02-11 21:46:14,220 - INFO - Next check in 5 seconds...
+2026-02-11 21:46:19,221 - INFO - ==================================================
+2026-02-11 21:46:19,222 - INFO - Starting check cycle at 2026-02-11 21:46:19
+2026-02-11 21:46:19,222 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:46:20,115 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:46:20,116 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:46:20,116 - INFO - No changes detected on any website
+2026-02-11 21:46:20,117 - INFO - Next check in 5 seconds...
+2026-02-11 21:46:25,119 - INFO - ==================================================
+2026-02-11 21:46:25,119 - INFO - Starting check cycle at 2026-02-11 21:46:25
+2026-02-11 21:46:25,120 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:46:25,846 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:46:25,846 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:46:25,847 - INFO - No changes detected on any website
+2026-02-11 21:46:25,847 - INFO - Next check in 5 seconds...
+2026-02-11 21:46:30,848 - INFO - ==================================================
+2026-02-11 21:46:30,849 - INFO - Starting check cycle at 2026-02-11 21:46:30
+2026-02-11 21:46:30,849 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:46:31,616 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:46:31,617 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:46:31,617 - INFO - No changes detected on any website
+2026-02-11 21:46:31,618 - INFO - Next check in 5 seconds...
+2026-02-11 21:46:36,620 - INFO - ==================================================
+2026-02-11 21:46:36,621 - INFO - Starting check cycle at 2026-02-11 21:46:36
+2026-02-11 21:46:36,621 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:46:37,394 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:46:37,395 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:46:37,396 - INFO - No changes detected on any website
+2026-02-11 21:46:37,397 - INFO - Next check in 5 seconds...
+2026-02-11 21:46:42,398 - INFO - ==================================================
+2026-02-11 21:46:42,399 - INFO - Starting check cycle at 2026-02-11 21:46:42
+2026-02-11 21:46:42,403 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:46:43,188 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:46:43,189 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:46:43,190 - INFO - No changes detected on any website
+2026-02-11 21:46:43,191 - INFO - Next check in 5 seconds...
+2026-02-11 21:46:48,193 - INFO - ==================================================
+2026-02-11 21:46:48,194 - INFO - Starting check cycle at 2026-02-11 21:46:48
+2026-02-11 21:46:48,195 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:46:49,227 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:46:49,227 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:46:49,228 - INFO - No changes detected on any website
+2026-02-11 21:46:49,229 - INFO - Next check in 5 seconds...
+2026-02-11 21:46:54,230 - INFO - ==================================================
+2026-02-11 21:46:54,231 - INFO - Starting check cycle at 2026-02-11 21:46:54
+2026-02-11 21:46:54,231 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:46:54,813 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:46:54,813 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:46:54,813 - INFO - No changes detected on any website
+2026-02-11 21:46:54,814 - INFO - Next check in 5 seconds...
+2026-02-11 21:46:59,814 - INFO - ==================================================
+2026-02-11 21:46:59,815 - INFO - Starting check cycle at 2026-02-11 21:46:59
+2026-02-11 21:46:59,815 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:47:00,244 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:47:00,244 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:47:00,244 - INFO - No changes detected on any website
+2026-02-11 21:47:00,245 - INFO - Next check in 5 seconds...
+2026-02-11 21:47:05,246 - INFO - ==================================================
+2026-02-11 21:47:05,246 - INFO - Starting check cycle at 2026-02-11 21:47:05
+2026-02-11 21:47:05,247 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:47:06,398 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:47:06,398 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:47:06,398 - INFO - No changes detected on any website
+2026-02-11 21:47:06,398 - INFO - Next check in 5 seconds...
+2026-02-11 21:47:11,399 - INFO - ==================================================
+2026-02-11 21:47:11,399 - INFO - Starting check cycle at 2026-02-11 21:47:11
+2026-02-11 21:47:11,400 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:47:11,813 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:47:11,814 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:47:11,814 - INFO - No changes detected on any website
+2026-02-11 21:47:11,814 - INFO - Next check in 5 seconds...
+2026-02-11 21:47:16,815 - INFO - ==================================================
+2026-02-11 21:47:16,815 - INFO - Starting check cycle at 2026-02-11 21:47:16
+2026-02-11 21:47:16,816 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:47:17,260 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:47:17,260 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:47:17,260 - INFO - No changes detected on any website
+2026-02-11 21:47:17,261 - INFO - Next check in 5 seconds...
+2026-02-11 21:47:21,145 - INFO - 
+Monitoring stopped by user
+2026-02-11 21:53:01,577 - INFO - Starting continuous website monitoring
+2026-02-11 21:53:01,577 - INFO - Checking every 5 seconds
+2026-02-11 21:53:01,578 - INFO - Press Ctrl+C to stop
+2026-02-11 21:53:01,578 - INFO - ==================================================
+2026-02-11 21:53:01,578 - INFO - Starting check cycle at 2026-02-11 21:53:01
+2026-02-11 21:53:01,578 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:53:02,595 - INFO - Changes detected for https://incelship.com/
+2026-02-11 21:53:02,596 - INFO - No Solana addresses found in https://incelship.com/
+2026-02-11 21:53:02,599 - INFO - Diff report saved: reports/changes_28d58fd769cecdfddb9cfb5c1f3100f0_20260211_215302.html
+2026-02-11 21:53:02,600 - INFO - [CHANGES DETECTED] https://incelship.com/
+2026-02-11 21:53:02,601 - INFO -    Report saved: reports/changes_28d58fd769cecdfddb9cfb5c1f3100f0_20260211_215302.html
+2026-02-11 21:53:02,602 - INFO - Next check in 5 seconds...
+2026-02-11 21:53:07,602 - INFO - ==================================================
+2026-02-11 21:53:07,603 - INFO - Starting check cycle at 2026-02-11 21:53:07
+2026-02-11 21:53:07,603 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:53:08,035 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:53:08,035 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:53:08,035 - INFO - No changes detected on any website
+2026-02-11 21:53:08,035 - INFO - Next check in 5 seconds...
+2026-02-11 21:53:11,205 - INFO - 
+Monitoring stopped by user
+2026-02-11 21:54:29,997 - INFO - Starting continuous website monitoring
+2026-02-11 21:54:29,997 - INFO - Checking every 2 seconds
+2026-02-11 21:54:29,997 - INFO - Press Ctrl+C to stop
+2026-02-11 21:54:29,997 - INFO - ==================================================
+2026-02-11 21:54:29,998 - INFO - Starting check cycle at 2026-02-11 21:54:29
+2026-02-11 21:54:29,998 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:54:31,008 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:54:31,008 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:54:31,009 - INFO - No changes detected on any website
+2026-02-11 21:54:31,009 - INFO - Next check in 2 seconds...
+2026-02-11 21:54:33,010 - INFO - ==================================================
+2026-02-11 21:54:33,010 - INFO - Starting check cycle at 2026-02-11 21:54:33
+2026-02-11 21:54:33,011 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:54:33,423 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:54:33,423 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:54:33,424 - INFO - No changes detected on any website
+2026-02-11 21:54:33,424 - INFO - Next check in 2 seconds...
+2026-02-11 21:54:35,425 - INFO - ==================================================
+2026-02-11 21:54:35,426 - INFO - Starting check cycle at 2026-02-11 21:54:35
+2026-02-11 21:54:35,426 - INFO - Checking website: https://incelship.com/
+2026-02-11 21:54:35,832 - INFO - No changes detected for https://incelship.com/
+2026-02-11 21:54:35,833 - INFO - [No changes] https://incelship.com/
+2026-02-11 21:54:35,833 - INFO - No changes detected on any website
+2026-02-11 21:54:35,833 - INFO - Next check in 2 seconds...
+2026-02-11 21:54:36,327 - INFO - 
+Monitoring stopped by user

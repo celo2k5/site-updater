@@ -1,0 +1,14 @@
+{
+  "websites": [
+    {
+      "url": "https://incelship.com/",
+      "headers": {
+        "User-Agent": "Website-Updater/1.0"
+      }
+    }
+  ],
+  "output_dir": "reports",
+  "backup_dir": "backups",
+  "check_interval": 2,
+  "continuous": true
+}
